@@ -10,6 +10,7 @@ import stranger_things from "./stranger_things";
 import the_collector from "./the_collector";
 import the_festival from "./the_festival";
 import the_grand_oak_hotel from "./the_grand_oak_hotel";
+import the_invisible_man from "./the_invisible_man";
 import the_legend_of_sleepy_hollow from "./the_legend_of_sleepy_hollow";
 import the_limens_of_belief from "./the_limens_of_belief";
 import the_nameless_city from "./the_nameless_city";
@@ -48,4 +49,5 @@ export default {
 	...the_nameless_city,
 	...zwtws,
 	...sanitarium,
+	...the_invisible_man,
 };
