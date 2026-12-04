@@ -7,5 +7,5 @@ export const getChapter2DividerDefaultIcon = (
 	if (divider.layoutType === "scenario") {
 		return divider.icon;
 	}
-	return getFactionIcon(divider.faction);
+	return divider.icon ?? getFactionIcon(divider.faction);
 };
